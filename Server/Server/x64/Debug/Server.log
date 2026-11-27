@@ -1,0 +1,6 @@
+﻿  Server.cpp
+C:\Users\Admin\Desktop\Server\Server\Server.cpp(78,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Admin\Desktop\Server\Server\Server.cpp(100,37): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\Admin\Desktop\Server\Server\Server.cpp(175,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Admin\Desktop\Server\Server\Server.cpp(221,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Server.vcxproj -> C:\Users\Admin\Desktop\Server\x64\Debug\Server.exe
